@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="view/main.css">
+  <link rel="stylesheet" href="view/main.css?v=3">
   <style>
     /* Critical fallback — always visible even if main.css fails to load */
     body { margin: 0; font-family: system-ui, sans-serif; color: #1a2332; background: #f7f5f0; }
@@ -93,10 +93,10 @@
             <div class="hero__frame-glow" aria-hidden="true"></div>
             <div class="hero__card">
               <img
-                src="public/images/7f7f5bf4-a628-41f8-a0bf-984495ba6f14.jpg"
-                alt="NCB membership profile — Pegie S. Perez, National Certified Bookkeeper"
-                width="480"
-                height="640"
+                src="public/images/header-profile.png"
+                alt="Graduation portrait in academic regalia"
+                width="1024"
+                height="1024"
                 loading="eager"
               >
               <div class="hero__card-footer">
@@ -551,8 +551,26 @@
     </div>
   </div>
 
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">PP</span>
+        <div>
+          <p class="footer__name">Pegie S. Perez, NCB</p>
+          <p class="footer__role">National Certified Bookkeeper · Ormoc City</p>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; <span id="year"></span> All rights reserved.</p>
+      <a href="#top" class="footer__top">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        Back to top
+      </a>
+    </div>
+  </footer>
+
   <!-- AI portfolio assistant -->
   <div class="ai-chat" id="ai-chat">
+    <div class="ai-chat__backdrop" id="ai-chat-backdrop" hidden aria-hidden="true"></div>
     <div class="ai-chat__panel" id="ai-chat-panel" hidden aria-hidden="true">
       <header class="ai-chat__header">
         <div class="ai-chat__header-text">
@@ -594,35 +612,18 @@
         </button>
       </form>
     </div>
-    <button type="button" class="ai-chat__toggle" id="ai-chat-toggle" aria-label="Open AI assistant" aria-expanded="false" aria-controls="ai-chat-panel">
-      <svg class="ai-chat__toggle-icon ai-chat__toggle-icon--open" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
-        <path d="M12 3c-1.2 0-2.4.6-3 1.7A3.5 3.5 0 004.5 8.5C3 9.8 2 11.8 2 14c0 3.9 3.1 7 7 7h1.5"/>
-        <path d="M12 3c1.2 0 2.4.6 3 1.7A3.5 3.5 0 0119.5 8.5C21 9.8 22 11.8 22 14c0 3.9-3.1 7-7 7H13.5"/>
-        <path d="M9.5 14h5M12 11.5v5"/>
-      </svg>
-      <svg class="ai-chat__toggle-icon ai-chat__toggle-icon--close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
-      <span class="ai-chat__toggle-label">AI</span>
-    </button>
   </div>
-
-  <footer class="site-footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <span class="footer__logo">PP</span>
-        <div>
-          <p class="footer__name">Pegie S. Perez, NCB</p>
-          <p class="footer__role">National Certified Bookkeeper · Ormoc City</p>
-        </div>
-      </div>
-      <p class="footer__copy">&copy; <span id="year"></span> All rights reserved.</p>
-      <a href="#top" class="footer__top">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-        Back to top
-      </a>
-    </div>
-  </footer>
+  <button type="button" class="ai-chat__toggle" id="ai-chat-toggle" aria-label="Open PEGIE AI" aria-expanded="false" aria-controls="ai-chat-panel">
+    <svg class="ai-chat__toggle-icon ai-chat__toggle-icon--open" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+      <path d="M12 3c-1.2 0-2.4.6-3 1.7A3.5 3.5 0 004.5 8.5C3 9.8 2 11.8 2 14c0 3.9 3.1 7 7 7h1.5"/>
+      <path d="M12 3c1.2 0 2.4.6 3 1.7A3.5 3.5 0 0119.5 8.5C21 9.8 22 11.8 22 14c0 3.9-3.1 7-7 7H13.5"/>
+      <path d="M9.5 14h5M12 11.5v5"/>
+    </svg>
+    <svg class="ai-chat__toggle-icon ai-chat__toggle-icon--close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    <span class="ai-chat__toggle-label">AI</span>
+  </button>
 
   <script src="view/main.js" defer></script>
-  <script src="view/ai-chat.js" defer></script>
+  <script src="view/ai-chat.js?v=3" defer></script>
 </body>
 </html>
